@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lookbook — My Outfits</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">Lookbook</div>
+    <nav>
+      <button id="new-outfit-btn">Create Outfit</button>
+      <button id="save-outfit-btn">Save Outfit</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="sidebar">
+      <h3>Your Closet</h3>
+      <div id="closet" class="closet">
+        <!-- draggable items -->
+        <div class="item" draggable="true" data-type="top"><img src="https://images.unsplash.com/photo-1520975924146-6b0f8b7b3f62?q=80&w=600&auto=format&fit=crop" alt="Top"></div>
+        <div class="item" draggable="true" data-type="bottom"><img src="https://images.unsplash.com/photo-1531853125717-5d8c0f6a8d4c?q=80&w=600&auto=format&fit=crop" alt="Bottom"></div>
+        <div class="item" draggable="true" data-type="shoes"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600&auto=format&fit=crop" alt="Shoes"></div>
+        <div class="item" draggable="true" data-type="accessory"><img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?q=80&w=600&auto=format&fit=crop" alt="Accessory"></div>
+      </div>
+
+      <h4>Filters</h4>
+      <div class="filters">
+        <label><input type="checkbox" id="show-tops" checked> Tops</label>
+        <label><input type="checkbox" id="show-bottoms" checked> Bottoms</label>
+        <label><input type="checkbox" id="show-shoes" checked> Shoes</label>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <h2>Outfit Builder</h2>
+      <div id="mannequin" class="mannequin" aria-label="Outfit builder drop area">
+        <div class="slot" data-slot="top"></div>
+        <div class="slot" data-slot="bottom"></div>
+        <div class="slot" data-slot="shoes"></div>
+        <div class="slot" data-slot="accessory"></div>
+      </div>
+
+      <h2>Saved Looks</h2>
+      <div id="gallery" class="gallery"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Made with ♥ — Lookbook</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
